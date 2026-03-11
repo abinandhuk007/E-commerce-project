@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LUXE | Modern Premium E-commerce</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="./css/style.css" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c83f6",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101722",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-white text-[#0d131c] antialiased">
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-[#e7ecf4]">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-12">
+                <a href="index.html" class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-3xl">diamond</span>
+                    <h1 class="text-xl font-extrabold tracking-tighter text-[#0d131c]">LUXE</h1>
+                </a>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="products.html">New Arrivals</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="products.html">Men</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="products.html">Women</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="products.html">Collections</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:flex items-center bg-[#f5f7f8] rounded-full px-4 py-2 w-64">
+                    <span class="material-symbols-outlined text-[#49699c] text-xl">search</span>
+                    <input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-[#49699c]"
+                        placeholder="Search collection..." type="text" />
+                </div>
+                <a href="cart.html" class="relative p-2 hover:bg-[#f5f7f8] rounded-full transition-colors">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                    <span
+                        class="absolute top-0 right-0 bg-primary text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full cart-count-badge" style="display: none;">0</span>
+                </a>
+                <button class="p-2 hover:bg-[#f5f7f8] rounded-full transition-colors md:hidden mobile-menu-btn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <div class="hidden md:block h-8 w-8 rounded-full bg-cover bg-center border border-[#e7ecf4]"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuU7vIooMC_JgPE7_R2IxyZ3rsCkmJinGSmhpOyDFjYDTm6viWLmpa8NI5g4Cs9JuXd7LIl4xJPNAHMRF9PV0dhICeEKJnjVLI9ghL_7Tyt2RFL9lQmxl2nQ43QrUfdsqMH24EqdunWeUwK0pBnTiM3SMyM27BwoUikbpAnoGSB_KuL-5TL_mhBRjz1wct5b1laSzCqGwGM_Ft4G1JIEXR0vj1x6viyEEqhkupkp3DReC9m6ZJhiqH-Ozy5Q6bdoKX-g11n1_6DiA')">
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden fixed inset-0 z-40 bg-white/95 backdrop-blur-xl pt-24 px-6 md:hidden">
+        <button class="mobile-menu-close absolute top-6 right-6 p-2 rounded-full bg-gray-100 text-[#0d131c]">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <nav class="flex flex-col gap-6 text-xl font-bold text-[#0d131c]">
+            <a class="hover:text-primary transition-colors" href="products.html">New Arrivals</a>
+            <a class="hover:text-primary transition-colors" href="products.html">Men</a>
+            <a class="hover:text-primary transition-colors" href="products.html">Women</a>
+            <a class="hover:text-primary transition-colors" href="products.html">Collections</a>
+        </nav>
+    </div>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[85vh] w-full flex items-center overflow-hidden bg-[#f5f7f8]">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-white/80 via-white/40 to-transparent z-10"></div>
+                <img alt="Elegantly dressed fashion model"
+                    class="w-full h-full object-cover object-center hero-image"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRmLfJqJqcGW5V3umlGRdy1gCQ4SfnliAactGJuLEfA3OSTXjMejDJo5GMAOsl9RCPekuAzvBg_iMuMdVBCzsAigjIUDat_vap2e5rXOViVQq1lf1BLypbYV15j6lNR1elkCZU5bV7wIzbLQHgPeUVhKpuEf26eD9EfWJ2MqiBckUOvi5BOUshoR8GM4LI9QM1J3GQ8p8hVg_AtRaYf4X5GEEukA4Flc5_ET8TL5vHH9Gq5wV0-PeXbcBZnND7GNK9bur_xSpnFXo" />
+            </div>
+            <div class="relative z-20 max-w-7xl mx-auto px-6 w-full">
+                <div class="max-w-xl space-y-6">
+                    <span
+                        class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase rounded">New
+                        Season '24</span>
+                    <h1 class="text-6xl md:text-7xl font-black leading-[1.1] tracking-tight text-[#0d131c]">
+                        Shop the <br /><span class="text-primary">Latest Trends</span>
+                    </h1>
+                    <p class="text-lg text-[#49699c] font-medium leading-relaxed max-w-md">
+                        Experience luxury and style with our new collection. Crafted for those who appreciate the finer
+                        things.
+                    </p>
+                    <div class="pt-4">
+                        <a href="products.html"
+                            class="inline-block bg-[#0d131c] hover:bg-primary text-white px-10 py-4 rounded-lg font-bold transition-all transform hover:scale-105 shadow-xl">
+                            Shop Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Features Bar -->
+        <section class="py-16 bg-white border-b border-[#e7ecf4]">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="flex flex-col items-center text-center space-y-3">
+                        <div class="size-14 rounded-full bg-primary/5 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-2xl">local_shipping</span>
+                        </div>
+                        <h3 class="font-bold text-base uppercase tracking-wider">Free Shipping</h3>
+                        <p class="text-sm text-[#49699c]">On all orders over $150</p>
+                    </div>
+                    <div class="flex flex-col items-center text-center space-y-3">
+                        <div class="size-14 rounded-full bg-primary/5 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-2xl">support_agent</span>
+                        </div>
+                        <h3 class="font-bold text-base uppercase tracking-wider">24/7 Support</h3>
+                        <p class="text-sm text-[#49699c]">Dedicated luxury concierge</p>
+                    </div>
+                    <div class="flex flex-col items-center text-center space-y-3">
+                        <div class="size-14 rounded-full bg-primary/5 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-2xl">verified_user</span>
+                        </div>
+                        <h3 class="font-bold text-base uppercase tracking-wider">Secure Payments</h3>
+                        <p class="text-sm text-[#49699c]">Encrypted checkout process</p>
+                    </div>
+                    <div class="flex flex-col items-center text-center space-y-3">
+                        <div class="size-14 rounded-full bg-primary/5 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-2xl">assignment_return</span>
+                        </div>
+                        <h3 class="font-bold text-base uppercase tracking-wider">Easy Returns</h3>
+                        <p class="text-sm text-[#49699c]">30-day hassle-free policy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Products -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <h2 class="text-3xl font-extrabold text-[#0d131c]">Featured Products</h2>
+                        <p class="text-[#49699c] mt-2">Discover our curated selection of premium essentials.</p>
+                    </div>
+                    <a class="text-primary font-bold hover:underline" href="products.html">View All Collection</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Product Card 1 -->
+                    <div class="product-card group relative product-item" data-id="luxury-wool-overcoat"> <!-- Added product-item class and data-id -->
+                        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-[#f5f7f8] mb-4">
+                            <img alt="Premium minimalist beige wool coat"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwcFenJXLF3I0zc-zNGqkiDoK4wqc4KZu2AkVvHTdMPC4iZTBctsQiXFH8h1duBMR3iTd9zWiiIYsUJVZFQfgqUHZG032UF2m6jJf8rknc1qWFoE112uTy7z71FI5FupMpAhP4XZcbbP04_C0KKYfU5FCnBSDnKDbd_P84Xku2U1qrmm5cYp7NgfkPAFZuOY960X65TVSGTF6GBFd23XSaQfsgw24LBfwfv5fnqpjjBtvBJ_gNlw942kxuBVKIdxGJKaI0FLpwQM8" />
+                            <div
+                                class="view-details absolute inset-0 bg-black/20 opacity-0 flex items-center justify-center transition-all duration-300 translate-y-4">
+                                <button
+                                    class="bg-white text-[#0d131c] px-6 py-2.5 rounded-full font-bold shadow-lg transform hover:scale-105">
+                                    View Details
+                                </button>
+                            </div>
+                            <span
+                                class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">New</span>
+                        </div>
+                        <h3 class="text-base font-bold text-[#0d131c]">Luxury Wool Overcoat</h3>
+                        <div class="flex justify-between items-center mt-1">
+                            <p class="text-primary font-semibold">$349.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div class="product-card group relative product-item" data-id="italian-leather-tote">
+                        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-[#f5f7f8] mb-4">
+                            <img alt="High-end leather handbag in obsidian black"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC49UAdF2RIrFaQwJYv8FhdEiKFzfbJXBqjuUfzRNzCrgLItERrY9_eg4xjWQ0akUw3H-UEJA5ij9-UGWzOY3-KCjS42ZK7i-CwsTH9RQ3pKAPG5KzIsFtfiEtaEG1BOW6zEr2ZiV2j8YLb05-8E-wpx6NtiEg0xcGcRUseU-5ITOZDsANCCGsQGyu4BhP7KjnovRAPifrabGIBvTZ_i6lCLQqHNjNY_pgFhgVzxGrg9dKLRG4C4o9JnQtW0b-hcDTVzFdzM273WzQ" />
+                            <div
+                                class="view-details absolute inset-0 bg-black/20 opacity-0 flex items-center justify-center transition-all duration-300 translate-y-4">
+                                <button
+                                    class="bg-white text-[#0d131c] px-6 py-2.5 rounded-full font-bold shadow-lg transform hover:scale-105">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="text-base font-bold text-[#0d131c]">Signature Leather Tote</h3>
+                        <div class="flex justify-between items-center mt-1">
+                            <p class="text-primary font-semibold">$210.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 3 -->
+                    <div class="product-card group relative product-item" data-id="midnight-quartz-watch">
+                        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-[#f5f7f8] mb-4">
+                            <img alt="Minimalist silver and white analog watch"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuARMf1orrzZRu1pnue1Q2YVJcwTF7XY6XSAOQ6azIolxzGrriZ59h_1xyJ6f9l3yPTsOe6ACDe152K_h9caY_E_gNXJLhUatR3KkbBrKVuc2B3BWztzHCg5C9VdqPqQata0BMWG0MumsbH4QK-ZQ0zYhNXdfY7_bajGYo4HgOs-laDapj2UArdxCNq8aVvwfXvYT9Dc3v3wcrhahTc9cVD6wnZYGeAL6Im86aHZmuY5_jTu9sFeAAF9EZlGde-LAiYigKpNkvehZgs" />
+                            <div
+                                class="view-details absolute inset-0 bg-black/20 opacity-0 flex items-center justify-center transition-all duration-300 translate-y-4">
+                                <button
+                                    class="bg-white text-[#0d131c] px-6 py-2.5 rounded-full font-bold shadow-lg transform hover:scale-105">
+                                    View Details
+                                </button>
+                            </div>
+                            <span
+                                class="absolute top-4 left-4 bg-[#0d131c] text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Sale</span>
+                        </div>
+                        <h3 class="text-base font-bold text-[#0d131c]">Chronos Minimalist Watch</h3>
+                        <div class="flex justify-between items-center mt-1">
+                            <p class="text-primary font-semibold">$185.00 <span
+                                    class="text-[#49699c] line-through text-xs ml-2">$225.00</span></p>
+                        </div>
+                    </div>
+                    <!-- Product Card 4 -->
+                    <div class="product-card group relative product-item" data-id="silk-button-down">
+                        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-[#f5f7f8] mb-4">
+                            <img alt="Fine silk white dress shirt"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSjVwwHcFHsRiH0g9CPZLMxSvcAGlt67yE8SzXDxLVIsxiLvOI0cXfi01Jcl96q6ES9xdXPfXmRr0PI7FZDbyfcK3Uys2C8zCt0cAzW3c8QrCOo_hwsVFWOmAEMK31tDZSiNgPsPaxB_TIl2GOb6goqqVS1P3b6mFdHGnrzXhFDIA78oIk_FHO7-ih3lwS823FAWzf9O7eRZUaDLwruCD-yck6531L8E9CAQgKgrN2QqU-vfv_AaMoLQdPDTeEXWRGaHMq4hn7Zyw" />
+                            <div
+                                class="view-details absolute inset-0 bg-black/20 opacity-0 flex items-center justify-center transition-all duration-300 translate-y-4">
+                                <button
+                                    class="bg-white text-[#0d131c] px-6 py-2.5 rounded-full font-bold shadow-lg transform hover:scale-105">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="text-base font-bold text-[#0d131c]">Premium Silk Shirt</h3>
+                        <div class="flex justify-between items-center mt-1">
+                            <p class="text-primary font-semibold">$129.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="py-24 bg-[#f5f7f8]">
+            <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+                <div class="space-y-3">
+                    <h2 class="text-3xl font-black text-[#0d131c]">Stay Updated</h2>
+                    <p class="text-[#49699c] max-w-lg mx-auto">Subscribe to our newsletter and be the first to know
+                        about new arrivals, exclusive events, and seasonal sales.</p>
+                </div>
+                <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                    <input class="flex-1 rounded-lg border-[#ced8e8] focus:border-primary focus:ring-primary h-12 px-6"
+                        placeholder="Your email address" type="email" />
+                    <button
+                        class="bg-primary hover:bg-blue-600 text-white font-bold px-8 h-12 rounded-lg transition-all shadow-lg shadow-primary/25"
+                        type="submit">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-white border-t border-[#e7ecf4] pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-16">
+                <div class="col-span-2 lg:col-span-2 space-y-6">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-3xl">diamond</span>
+                        <h2 class="text-xl font-extrabold tracking-tighter text-[#0d131c]">LUXE</h2>
+                    </div>
+                    <p class="text-[#49699c] text-sm leading-relaxed max-w-xs">
+                        Elevating your everyday style with curated luxury collections. Quality craftsmanship,
+                        sustainable practices, and timeless design.
+                    </p>
+                </div>
+                <!-- Links Omitted for Brevity -->
+            </div>
+            <div class="border-t border-[#e7ecf4] pt-8 flex flex-col md:row items-center justify-between gap-6">
+                <p class="text-xs text-[#49699c] font-medium">© 2024 LUXE Premium E-commerce. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="js/navigation.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

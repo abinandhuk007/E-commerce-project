@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Your Bag | LUXE Premium E-commerce</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="css/style.css" rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#3c83f6",
+            "background-light": "#f5f7f8",
+            "background-dark": "#101722",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+  <!-- Top Navigation Bar -->
+  <header
+    class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-12">
+          <a href="index.html" class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-3xl">diamond</span>
+            <h2 class="text-2xl font-extrabold tracking-tighter">LUXE</h2>
+          </a>
+          <nav class="hidden md:flex items-center gap-8">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="products.html">Collections</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors text-primary border-b-2 border-primary pb-1"
+              href="products.html">New Arrivals</a>
+          </nav>
+        </div>
+        <div class="flex items-center gap-6">
+          <div class="flex items-center gap-4">
+            <a href="cart.html"
+              class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors relative">
+              <span class="material-symbols-outlined">shopping_bag</span>
+              <span
+                class="absolute top-1 right-1 bg-primary text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full cart-count-badge"
+                style="display: none;">0</span>
+            </a>
+            <button
+              class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors relative md:hidden mobile-menu-btn">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu hidden fixed inset-0 z-40 bg-white/95 backdrop-blur-xl pt-24 px-6 md:hidden">
+    <button
+      class="mobile-menu-close absolute top-6 right-6 p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <nav class="flex flex-col gap-6 text-xl font-bold text-[#0d131c]">
+      <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+      <a class="hover:text-primary transition-colors" href="products.html">Collections</a>
+    </nav>
+  </div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 min-h-screen">
+    <!-- Breadcrumbs -->
+    <nav class="flex items-center gap-2 text-xs font-medium text-gray-400 uppercase tracking-widest mb-8">
+      <a class="hover:text-black dark:hover:text-white" href="index.html">Home</a>
+      <span class="material-symbols-outlined text-sm">chevron_right</span>
+      <span class="text-black dark:text-white">Shopping Bag</span>
+    </nav>
+
+    <div class="flex flex-col lg:flex-row gap-16 items-start">
+      <!-- Left: Cart Items List -->
+      <div class="flex-1 w-full">
+        <div class="flex items-end justify-between mb-8 pb-4 border-b border-gray-200 dark:border-gray-800">
+          <div>
+            <h2 class="text-4xl font-bold tracking-tight mb-2">Your Bag</h2>
+            <p class="text-gray-500 font-medium">Review your items.</p>
+          </div>
+        </div>
+        <!-- Cart Items Container -->
+        <div class="space-y-8" id="cart-items-container">
+          <!-- Items will be injected by JS -->
+        </div>
+      </div>
+
+      <!-- Right: Order Summary Sidebar -->
+      <aside class="w-full lg:w-[400px] sticky top-28">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-8 shadow-sm border border-gray-100 dark:border-slate-800">
+          <h3 class="text-xl font-bold mb-8 border-b border-gray-100 pb-4 tracking-tight">Order Summary</h3>
+          <div class="space-y-4 mb-8">
+            <div class="flex justify-between text-gray-500 font-medium">
+              <span>Shipping</span>
+              <span class="text-green-600 font-bold">Free</span>
+            </div>
+            <div class="flex justify-between text-gray-500 font-medium">
+              <span>Tax (Est. 8%)</span>
+              <span class="text-gray-400 font-bold text-xs uppercase tracking-wider">Calculated at Checkout</span>
+            </div>
+          </div>
+          <div class="flex justify-between items-center mb-8 pt-6 border-t border-gray-100">
+            <span class="text-lg font-bold">Estimated Total</span>
+            <span class="text-3xl font-black text-primary" id="cart-total">$0.00</span>
+          </div>
+          <button onclick="window.location.href='checkout.html'"
+            class="w-full bg-primary hover:bg-primary/90 text-white py-4 rounded-xl font-bold text-lg transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-3 group">
+            Proceed to Checkout
+            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </button>
+          <!-- Badges -->
+          <div class="mt-8 pt-8 border-t border-gray-100">
+            <div class="flex flex-wrap justify-center gap-4 opacity-40 grayscale mb-6">
+              <span class="material-symbols-outlined text-3xl">credit_card</span>
+              <span class="material-symbols-outlined text-3xl">lock</span>
+            </div>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3 text-xs text-gray-400 font-semibold uppercase tracking-widest">
+                <span class="material-symbols-outlined text-green-500">verified_user</span>
+                Secure checkout encryption
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="js/navigation.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
